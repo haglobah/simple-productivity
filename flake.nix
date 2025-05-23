@@ -43,6 +43,7 @@
             nixfmt-rfc-style
             just
             concurrently
+            gleam
             nodejs_22
           ];
           commands = [
